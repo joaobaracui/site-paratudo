@@ -1,0 +1,207 @@
+/* ================================================ */
+/* PALETA DE CORES E VARIÁVEIS GLOBAIS              */
+/* ================================================ */
+:root {
+  --cor-vermelho-paratudo: #d11326;
+  --cor-vermelho-hover: #e03143;
+  --cor-preto-paratudo: #020202;
+  --cor-cinza-escuro: #333333;
+  --cor-branco: #ffffff;
+  --cor-fundo-claro: #f8f9fa;
+  
+}
+
+/* ================================================ */
+/* ESTILOS GERAIS                                   */
+/* ================================================ */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 87px; /* Ajuste este valor se necessário */
+}
+
+body {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  color: var(--cor-cinza-escuro);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+/* Seções com fundo claro */
+.bg-light {
+  background-color: var(--cor-fundo-claro) !important;
+}
+
+/* ================================================ */
+/* COMPONENTES DO SITE                              */
+/* ================================================ */
+
+/* --- Barra de Navegação --- */
+.navbar {
+  background-color: var(--cor-preto-paratudo);
+  transition: background-color 0.3s ease;
+}
+.navbar .nav-link {
+    color: var(--cor-branco);
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--cor-vermelho-paratudo);
+  transform: translateY(-2px);
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Botões --- */
+.botao {
+  background-color: var(--cor-vermelho-paratudo);
+  color: var(--cor-branco);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+.botao:hover {
+  background-color: var(--cor-vermelho-hover);
+  color: var(--cor-branco);
+  transform: scale(1.05);
+}
+.botao:active {
+  transform: scale(0.98);
+}
+
+/* --- Cards de Missão, Visão, Valores --- */
+.card-custom {
+  border: 1px solid #eee;
+  border-top: 5px solid var(--cor-vermelho-paratudo);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 16px;
+  background: var(--cor-branco);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.61);
+}
+
+.card-custom:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.74);
+}
+
+.card-custom img {
+  transition: transform 0.3s ease;
+}
+
+.card-custom:hover img {
+  transform: scale(1.1);
+}
+
+/* --- Seção de Citação (Quote) --- */
+.quote-section {
+  max-width: 1200px;
+  margin: 3rem auto;
+  text-align: center;
+}
+.quote-section h4 {
+  padding-bottom: 30px;
+  
+}
+.quote-images {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.quote-images img {
+  max-width: 48%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* --- Carrossel de Produtos --- */
+.product-slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: var(--cor-fundo-claro);
+  padding: 40px 0;
+  background-color: #cecece;
+}
+.product-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 50s linear infinite;
+}
+.product-card {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  margin: 0 20px;
+  background-color: var(--cor-branco);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 2px 2px 0px 2px rgb(142, 143, 142);
+}
+.product-card img {
+  width: 100%;
+  height: auto;
+  object-fit:cover;
+}
+.product-slider:hover .product-track {
+  animation-play-state:running;
+}
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* --- Seção de Contatos --- */
+#contato .card-title i,
+#contato a i {
+  color: var(--cor-vermelho-paratudo);
+}
+
+/* --- Rodapé --- */
+footer {
+  background-color: var(--cor-preto-paratudo);
+  color: #ccc; /* Cinza claro para melhor leitura */
+}
+footer h5 {
+    color: var(--cor-branco);
+}
+footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: var(--cor-vermelho-paratudo);
+}
+.social-link {
+  color: var(--cor-branco);
+  transition: all 0.3s ease;
+}
+.social-link:hover {
+  color: var(--cor-vermelho-paratudo);
+  transform: scale(1.2);
+}
+
+
+#carouselExampleIndicators {
+  margin-top: 30px;
+}
+
+
+
+
+
